@@ -6,7 +6,7 @@ public class AutorPrincipal {
 
     public static void main (String[] args) {
 
-        // 1. Crear un objeto Autor usando el constructor completo
+
         Autor autor = new Autor(
                 1,
                 "Gabriel",
@@ -16,19 +16,19 @@ public class AutorPrincipal {
                 "gabo@literatura.com"
         );
 
-        // 2. Imprimir el objeto para verificar que los datos se asignaron correctamente
-        // Esto llama automáticamente al método toString() de la clase Autor
+
+        // método toString() de la clase Autor
         System.out.println("--- Prueba de la Clase Autor ---");
         System.out.println(autor.toString());
 
-        // --- Prueba adicional con Getters y Setters ---
-        // 3. Modificar un atributo usando un setter
+        //  Getters y Setters ---
+        // atributo usando un setter
         autor.setTelefono("555-987654");
 
-        // 4. Imprimir un atributo específico usando un getter
+        // atributo usando un getter
         System.out.println("\nTeléfono actualizado: " + autor.getTelefono());
 
-        // 5. Crear un segundo objeto usando el constructor vacío y setters
+
         Autor autor2 = new Autor();
         autor2.setIdAutor(2);
         autor2.setNombre("Mario");

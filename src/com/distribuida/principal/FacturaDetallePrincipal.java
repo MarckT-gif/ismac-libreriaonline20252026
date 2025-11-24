@@ -9,7 +9,7 @@ public class FacturaDetallePrincipal {
 
     public static void main(String[] args) {
 
-        // --- 1. PREPARACIÓN DE OBJETOS BASE (Las Dependencias más lejanas) ---
+
 
         // Cliente (Dependencia de Factura)
         Cliente cliente = new Cliente(1, "1723601470", "Juan", "Taipe", "Av. Tumbaco", "0989950500", "jtaipe@correo.com");
@@ -33,11 +33,11 @@ public class FacturaDetallePrincipal {
         libro2.setAutor(autorA);
         libro2.setCategoria(catFiccion);
 
-        // --- 2. CREACIÓN DE LA FACTURA PRINCIPAL ---
+        //  CREACIÓN DE LA FACTURA PRINCIPAL
 
         Factura factura = getFactura(cliente, libro1, libro2);
 
-        // --- 5. IMPRESIÓN Y VERIFICACIÓN ---
+        //  IMPRESIÓN Y VERIFICACIÓN
 
         System.out.println("--- PRUEBA DE LA FACTURA COMPLETA ---");
         System.out.println(factura.toString()); // Muestra la Factura y el Cliente
@@ -55,13 +55,13 @@ public class FacturaDetallePrincipal {
         factura.setFecha(new Date());
         factura.setCliente(cliente); // Inyección de Cliente
 
-        // --- 3. CREACIÓN Y ASOCIACIÓN DE DETALLES (Líneas de la compra) ---
+        //  CREACIÓN DE DETALLES (Líneas de la compra)
 
         // Detalle 1: 2 unidades de "Cien años de soledad"
         double subtotal1 = 2 * libro1.getPrecio();
         FacturaDetalle det1 = new FacturaDetalle(1, 2, subtotal1, factura, libro1);
 
-        // Detalle 2: 1 unidad de "El amor en los tiempos del cólera"
+        // Detalle 2: 1 uniaad de "El amor en los tiempos del cólera"
         double subtotal2 = 1 * libro2.getPrecio();
         FacturaDetalle det2 = new FacturaDetalle(2, 1, subtotal2, factura, libro2);
 
@@ -70,12 +70,11 @@ public class FacturaDetallePrincipal {
         listaDetalles.add(det1);
         listaDetalles.add(det2);
 
-        // --- 4. INYECCIÓN FINAL Y CÁLCULO DE TOTALES ---
 
-        // 4.1. Inyectar la lista de detalles en la Factura
+        //  Inyectar la lista de detalles en la Factura
         factura.setDetalles(listaDetalles); // Esto completa la relación UNO a MUCHOS
 
-        // 4.2. Recalcular y asignar totales
+        // Recalcular y asignar totales
         double neto = subtotal1 + subtotal2; // 31.00 + 12.00 = 43.00
         double iva = neto * 0.15; // Asumiendo 15% de IVA
         double total = neto + iva;

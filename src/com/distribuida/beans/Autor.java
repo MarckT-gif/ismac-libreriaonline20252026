@@ -2,7 +2,7 @@ package com.distribuida.beans;
 
 public class Autor {
 
-    // --- 1. ATRIBUTOS PROPIOS (Datos de la tabla) ---
+    // -- ATRIBUTOS PROPIOS (Datos de la tabla) ---
     private int idAutor;
     private String nombre;
     private String apellido;
@@ -10,7 +10,7 @@ public class Autor {
     private String telefono;
     private String correo;
 
-    // --- 2. CONSTRUCTORES ---
+    // -- CONSTRUCTORES ---
 
     // Constructor vacío por defecto
     public Autor() { }
@@ -25,7 +25,7 @@ public class Autor {
         this.correo = correo;
     }
 
-    // --- 3. GETTERS Y SETTERS ---
+    // GETTERS Y SETTERS ---
 
     public int getIdAutor() {
         return idAutor;
@@ -75,7 +75,7 @@ public class Autor {
         this.correo = correo;
     }
 
-    // --- 4. MÉTODO toString() ---
+    // ---MÉTODO toString() ---
 
     @Override
     public String toString() {

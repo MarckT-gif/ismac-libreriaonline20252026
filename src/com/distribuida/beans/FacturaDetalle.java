@@ -2,23 +2,21 @@ package com.distribuida.beans;
 
 public class FacturaDetalle {
 
-    // --- 1. ATRIBUTOS PROPIOS (Datos de la tabla) ---
+    // atributos propios
     private int idFacturaDetalle;
     private int cantidad;
     private double subtotal;
 
-    // --- 2. INYECCIÓN DE DEPENDENCIAS (Foreign Keys del diagrama) ---
-    // Relación N:1 -> Un detalle pertenece a una Factura
+    // INYECCIÓN DE DEPENDENCIAS  ---
+
     private Factura factura;
-    // Relación N:1 -> Un detalle hace referencia a un Libro
+
     private Libro libro;
 
-    // --- 3. CONSTRUCTORES ---
+    //  CONSTRUCTORES ---
 
-    // Constructor vacío por defecto
     public FacturaDetalle() { }
 
-    // Constructor con todos los parámetros
     public FacturaDetalle(int idFacturaDetalle, int cantidad, double subtotal, Factura factura, Libro libro) {
         this.idFacturaDetalle = idFacturaDetalle;
         this.cantidad = cantidad;
@@ -27,9 +25,9 @@ public class FacturaDetalle {
         this.libro = libro;
     }
 
-    // --- 4. GETTERS Y SETTERS ---
+    // --- GETTERS Y SETTERS ---
 
-    // Getters y Setters para atributos propios
+    // Getters y Setters
     public int getIdFacturaDetalle() {
         return idFacturaDetalle;
     }
@@ -71,7 +69,7 @@ public class FacturaDetalle {
         this.libro = libro;
     }
 
-    // --- 5. MÉTODO toString() ---
+    // --- MÉTODO toString() ---
 
     @Override
     public String toString() {

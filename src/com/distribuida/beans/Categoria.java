@@ -2,24 +2,24 @@ package com.distribuida.beans;
 
 public class Categoria {
 
-    // --- 1. ATRIBUTOS PROPIOS (Datos de la tabla) ---
+    // --- ATRIBUTOS PROPIOS  ---
     private int idCategoria;
     private String categoria; // Nombre de la categoría (ej: "Ficción")
     private String descripcion;
 
-    // --- 2. CONSTRUCTORES ---
+    // --- CONSTRUCTORES ---
 
-    // Constructor vacío por defecto
+
     public Categoria() { }
 
-    // Constructor con todos los parámetros
+
     public Categoria(int idCategoria, String categoria, String descripcion) {
         this.idCategoria = idCategoria;
         this.categoria = categoria;
         this.descripcion = descripcion;
     }
 
-    // --- 3. GETTERS Y SETTERS ---
+    // -- GETTERS Y SETTERS ---
 
     public int getIdCategoria() {
         return idCategoria;
@@ -45,7 +45,7 @@ public class Categoria {
         this.descripcion = descripcion;
     }
 
-    // --- 4. MÉTODO toString() ---
+    // --- toString() ---
 
     @Override
     public String toString() {

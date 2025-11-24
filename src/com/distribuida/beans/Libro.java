@@ -4,7 +4,7 @@ import java.util.Date; // Necesario para el atributo fecha_publicacion
 
 public class Libro {
 
-    // --- 1. ATRIBUTOS PROPIOS (Datos de la tabla) ---
+    //  ATRIBUTOS PROPIOS (Datos de la tabla) ---
     private int idLibro;
     private String titulo;
     private String editorial;
@@ -20,18 +20,18 @@ public class Libro {
     private String presentacion;
     private float precio; // Utilizo float/double para precio, como en tu diagrama
 
-    // --- 2. INYECCIÓN DE DEPENDENCIAS (Foreign Keys del diagrama) ---
-    // Relación N:1 -> Un Libro tiene una Categoria
+    // --- INYECCIÓN DE DEPENDENCIAS (Foreign Keys del diagrama) ---
+
     private Categoria categoria;
-    // Relación N:1 -> Un Libro tiene un Autor
+
     private Autor autor;
 
-    // --- 3. CONSTRUCTORES ---
+    // --- CONSTRUCTORES ---
 
-    // Constructor vacío por defecto
+
     public Libro() { }
 
-    // Constructor con todos los parámetros (incluyendo dependencias)
+
     public Libro(int idLibro, String titulo, String editorial, int numPaginas, String edicion, String idioma, Date fechaPublicacion, String descripcion, String tpoPasta, String ISBN, int numEjemplares, String portada, String presentacion, float precio, Categoria categoria, Autor autor) {
         this.idLibro = idLibro;
         this.titulo = titulo;
@@ -51,9 +51,9 @@ public class Libro {
         this.autor = autor;
     }
 
-    // --- 4. GETTERS Y SETTERS ---
+    // --- GETTERS Y SETTERS ---
 
-    // Getters y Setters para atributos propios (Solo se incluyen los principales para brevedad, pero se necesitan todos)
+
 
     public int getIdLibro() { return idLibro; }
     public void setIdLibro(int idLibro) { this.idLibro = idLibro; }
@@ -61,7 +61,7 @@ public class Libro {
     public String getTitulo() { return titulo; }
     public void setTitulo(String titulo) { this.titulo = titulo; }
 
-    // ... (El resto de getters y setters para los atributos propios deben ir aquí)
+
 
     public float getPrecio() { return precio; }
     public void setPrecio(float precio) { this.precio = precio; }
@@ -75,7 +75,7 @@ public class Libro {
     public void setAutor(Autor autor) { this.autor = autor; }
 
 
-    // --- 5. MÉTODO toString() ---
+    // --- MÉTODO toString() ---
 
     @Override
     public String toString() {
@@ -90,5 +90,17 @@ public class Libro {
                 ", categoria='" + nombreCategoria + '\'' +
                 ", ISBN='" + ISBN + '\'' +
                 '}';
+    }
+
+    public void setEditorial(String editorialSur) {
+    }
+
+    public void setNumPaginas(int i) {
+    }
+
+    public void setISBN(String s) {
+    }
+
+    public void setPrecio(Date date) {
     }
 }
